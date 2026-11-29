@@ -282,7 +282,8 @@ img {
     margin-inline: auto;
     border: 1px solid rgba(85, 217, 245, 0.28);
     background: rgba(16, 28, 45, 0.72);
-    box-shadow: 20px 20px 0 rgba(75, 140, 255, 0.06);
+    box-shadow: 20px 20px 0 rgba(75, 140, 255, 0.06),
+                0 0 36px rgba(85, 217, 245, 0.08);
 }
 
 .window-bar {
@@ -309,18 +310,27 @@ img {
 }
 
 .portrait {
-    width: calc(100% - 28px);
-    height: 470px;
-    margin: 14px;
+    position: relative;
+    width: min(390px, calc(100% - 48px));
+    height: auto;
+    aspect-ratio: 1 / 1;
+    margin: 24px auto;
     overflow: hidden;
-    border: 1px solid rgba(85, 217, 245, 0.16);
+    border: 2px solid var(--cyan);
+    border-radius: 50%;
+    background: var(--navy);
+    box-shadow: 0 0 18px rgba(85, 217, 245, 0.24),
+                inset 0 0 20px rgba(75, 140, 255, 0.16),
+                0 0 0 8px rgba(7, 17, 31, 0.95),
+                0 0 0 9px rgba(75, 140, 255, 0.65);
 }
 
 .portrait img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 50% 38%;
+    object-position: 50% 32%;
+    border-radius: 50%;
     filter: grayscale(20%) contrast(1.06);
     transition: filter 300ms ease, transform 400ms ease;
 }
@@ -939,7 +949,7 @@ img {
     }
 
     .portrait {
-        height: 420px;
+        width: min(350px, calc(100% - 44px));
     }
 
     .skill-grid {
@@ -1040,7 +1050,7 @@ img {
     }
 
     .portrait {
-        height: 430px;
+        width: min(330px, calc(100% - 40px));
     }
 
     .code-orbit {
@@ -1184,10 +1194,6 @@ img {
     .nav-list {
         grid-template-columns: repeat(3, auto);
         gap: 8px;
-    }
-
-    .portrait {
-        height: 380px;
     }
 
     .portrait-data {
