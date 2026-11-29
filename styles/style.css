@@ -322,7 +322,7 @@ img {
     object-fit: cover;
     object-position: 50% 38%;
     filter: grayscale(20%) contrast(1.06);
-    transition: filter 400ms ease, transform 600ms ease;
+    transition: filter 300ms ease, transform 400ms ease;
 }
 
 .portrait-window:hover .portrait img {
@@ -881,7 +881,8 @@ img {
     transition: background 180ms ease, color 180ms ease;
 }
 
-.email-button b {
+.email-arrow {
+    flex: 0 0 auto;
     color: var(--cyan);
     font-size: 20px;
 }
@@ -891,7 +892,7 @@ img {
     color: var(--navy);
 }
 
-.email-button:hover b {
+.email-button:hover .email-arrow {
     color: var(--navy);
 }
 
