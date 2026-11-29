@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Aaron F. Lastimoso - Student and future web developer portfolio">
-    <title>Aaron F. Lastimoso | Portfolio</title>
+    <meta name="description" content="Aaron F. Lastimoso — IT student and aspiring software developer portfolio">
+    <title>Aaron F. Lastimoso | IT Portfolio</title>
     <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
@@ -12,204 +12,272 @@
 
     <header class="site-header">
         <nav class="nav-shell" aria-label="Primary navigation">
-            <a class="wordmark" href="#home" aria-label="Aaron F. Lastimoso, home">
-                <span>A</span>L.
+            <a class="brand" href="#home" aria-label="Aaron F. Lastimoso - Home">
+                <span class="brand-mark">&lt;/&gt;</span>
+                <span class="brand-name">aaron.dev</span>
             </a>
-
             <ul class="nav-list" role="list">
+                <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Work</a></li>
-                <li><a class="nav-contact" href="#contact">Let's talk</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main id="main-content">
         <section class="hero" id="home" aria-labelledby="hero-title">
-            <div class="hero-copy">
-                <p class="eyebrow"><span aria-hidden="true"></span> Portfolio / 2026</p>
-                <h1 id="hero-title">
-                    Aaron F.<br>
-                    <em>Lastimoso</em>
-                </h1>
-                <p class="hero-role">Student <span>|</span> Future Web Developer</p>
-                <p class="hero-intro">
-                    Welcome to my personal portfolio! This website showcases
-                    my skills, projects, experiences, and creativity as a
-                    student who is passionate about learning and technology.
-                </p>
-                <a class="primary-link" href="#projects">
-                    Explore selected work
-                    <span aria-hidden="true">↗</span>
-                </a>
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <p class="status-line"><span></span> Portfolio system / online</p>
+                    <h1 id="hero-title">Hello, I'm<br><strong>Aaron F. Lastimoso</strong></h1>
+                    <p class="hero-role">IT Student <span>|</span> Aspiring Software Developer</p>
+                    <p class="hero-intro">
+                        Welcome to my personal portfolio! This website showcases
+                        my skills, projects, experiences, and creativity as a
+                        student who is passionate about learning and technology.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projects">
+                            Explore My Work
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                        <a class="button button-secondary" href="#contact">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="portrait-column">
+                    <div class="portrait-window">
+                        <div class="window-bar" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                            <p>profile.jpg</p>
+                        </div>
+                        <figure class="portrait">
+                            <img src="assets/Profile.jpg" alt="Portrait of Aaron F. Lastimoso" width="640" height="760">
+                        </figure>
+                        <div class="portrait-data" aria-hidden="true">
+                            <p><span>STATUS</span> LEARNING</p>
+                            <p><span>FOCUS</span> WEB / SOFTWARE</p>
+                        </div>
+                    </div>
+                    <div class="code-orbit" aria-hidden="true">
+                        <span>{ }</span>
+                    </div>
+                </div>
             </div>
 
-            <figure class="portrait">
-                <img src="assets/Profile.jpg" alt="Portrait of Aaron F. Lastimoso" width="640" height="760">
-                <figcaption>
-                    <span>Student Portfolio</span>
-                    <span>Open to learning</span>
-                </figcaption>
-            </figure>
+            <div class="terminal-line" aria-hidden="true">
+                <span>~/portfolio</span>
+                <span>$ build future --with passion</span>
+                <span class="cursor"></span>
+            </div>
         </section>
 
         <section class="about section" id="about" aria-labelledby="about-title">
-            <div class="section-label">
-                <p>01</p>
-                <p>About</p>
-            </div>
+            <div class="section-shell">
+                <header class="section-heading">
+                    <p><span>01</span> / About</p>
+                    <span class="section-rule"></span>
+                </header>
 
-            <div class="about-layout">
-                <h2 id="about-title">Curious by nature.<br><em>Creative by practice.</em></h2>
-                <div class="about-copy">
-                    <p>
-                        Hi! My name is Aaron F. Lastimoso. I am a student who enjoys
-                        learning new things, exploring technology, and developing my
-                        skills. I created this portfolio to share my personal
-                        information, achievements, and projects.
-                    </p>
-                    <p>
-                        I believe that every experience is an opportunity to improve
-                        myself and become better at what I do. My goal is to continue
-                        learning, gaining knowledge, and achieving my dreams.
-                    </p>
+                <div class="about-grid">
+                    <div class="about-title">
+                        <p class="code-comment">// who I am</p>
+                        <h2 id="about-title">Learning the craft.<br><span>Building the future.</span></h2>
+                    </div>
+                    <div class="about-copy">
+                        <p>
+                            Hi! My name is Aaron F. Lastimoso. I am a student who enjoys
+                            learning new things, exploring technology, and developing my
+                            skills. I created this portfolio to share my personal
+                            information, achievements, and projects.
+                        </p>
+                        <p>
+                            I believe that every experience is an opportunity to improve
+                            myself and become better at what I do. My goal is to continue
+                            learning, gaining knowledge, and achieving my dreams.
+                        </p>
+                        <div class="about-tags" aria-label="Areas of interest">
+                            <span>Technology</span>
+                            <span>Continuous Learning</span>
+                            <span>Software Development</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <section class="skills section" id="skills" aria-labelledby="skills-title">
-            <div class="section-label">
-                <p>02</p>
-                <p>Capabilities</p>
-            </div>
+            <div class="section-shell">
+                <header class="section-heading">
+                    <p><span>02</span> / Expertise</p>
+                    <span class="section-rule"></span>
+                </header>
 
-            <div class="skills-heading">
-                <h2 id="skills-title">What I bring<br>to the <em>table.</em></h2>
-            </div>
+                <div class="skills-title-row">
+                    <h2 id="skills-title">Technical &amp; Personal Skills</h2>
+                    <p>Tools and abilities developed through learning and practice.</p>
+                </div>
 
-            <div class="skill-list" role="list">
-                <article class="skill-item" role="listitem">
-                    <p class="skill-number">01</p>
-                    <h3>HTML</h3>
-                    <p>I can create the structure and content of a website using HTML.</p>
-                </article>
-                <article class="skill-item" role="listitem">
-                    <p class="skill-number">02</p>
-                    <h3>CSS</h3>
-                    <p>I can design and style websites using colors, layouts, and different elements.</p>
-                </article>
-                <article class="skill-item" role="listitem">
-                    <p class="skill-number">03</p>
-                    <h3>Communication</h3>
-                    <p>I can share my ideas, express myself, and communicate with other people.</p>
-                </article>
-                <article class="skill-item" role="listitem">
-                    <p class="skill-number">04</p>
-                    <h3>Creativity</h3>
-                    <p>I enjoy creating new ideas and finding creative ways to complete tasks.</p>
-                </article>
+                <div class="skill-grid" role="list">
+                    <article class="skill-card" role="listitem">
+                        <div class="skill-icon html-icon" aria-hidden="true">&lt;/&gt;</div>
+                        <p class="skill-type">Technical</p>
+                        <h3>HTML</h3>
+                        <p>I can create the structure and content of a website using HTML.</p>
+                        <div class="skill-footer" aria-hidden="true"><span></span><span></span><span></span></div>
+                    </article>
+                    <article class="skill-card" role="listitem">
+                        <div class="skill-icon css-icon" aria-hidden="true">{ }</div>
+                        <p class="skill-type">Technical</p>
+                        <h3>CSS</h3>
+                        <p>I can design and style websites using colors, layouts, and different elements.</p>
+                        <div class="skill-footer" aria-hidden="true"><span></span><span></span><span></span></div>
+                    </article>
+                    <article class="skill-card" role="listitem">
+                        <div class="skill-icon communication-icon" aria-hidden="true">●─●</div>
+                        <p class="skill-type">Personal</p>
+                        <h3>Communication</h3>
+                        <p>I can share my ideas, express myself, and communicate with other people.</p>
+                        <div class="skill-footer" aria-hidden="true"><span></span><span></span><span></span></div>
+                    </article>
+                    <article class="skill-card" role="listitem">
+                        <div class="skill-icon creativity-icon" aria-hidden="true">✦</div>
+                        <p class="skill-type">Personal</p>
+                        <h3>Creativity</h3>
+                        <p>I enjoy creating new ideas and finding creative ways to complete tasks.</p>
+                        <div class="skill-footer" aria-hidden="true"><span></span><span></span><span></span></div>
+                    </article>
+                </div>
             </div>
         </section>
 
         <section class="projects section" id="projects" aria-labelledby="projects-title">
-            <div class="section-label">
-                <p>03</p>
-                <p>Selected work</p>
-            </div>
+            <div class="section-shell">
+                <header class="section-heading">
+                    <p><span>03</span> / Work</p>
+                    <span class="section-rule"></span>
+                </header>
 
-            <div class="projects-heading">
-                <h2 id="projects-title">A selection of<br><em>my projects.</em></h2>
-                <p>Three explorations in design, development, and learning.</p>
-            </div>
+                <div class="projects-title-row">
+                    <h2 id="projects-title">Featured Projects</h2>
+                    <p>Selected academic and personal work</p>
+                </div>
 
-            <div class="project-grid">
-                <article class="project-card project-card-featured">
-                    <div class="project-visual visual-portfolio" aria-hidden="true">
-                        <div class="browser-frame">
-                            <div class="browser-bar"><span></span><span></span><span></span></div>
-                            <div class="browser-content">
-                                <p>AL.</p>
-                                <strong>Personal<br>Portfolio</strong>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <div class="project-preview portfolio-preview" aria-hidden="true">
+                            <div class="preview-toolbar">
+                                <span></span><span></span><span></span>
+                                <p>portfolio.html</p>
+                            </div>
+                            <div class="preview-layout">
+                                <div class="preview-sidebar">AL<br><span>01</span></div>
+                                <div class="preview-main">
+                                    <p>HELLO_WORLD</p>
+                                    <strong>Aaron</strong>
+                                    <div></div>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="project-meta">
-                        <div>
-                            <p class="project-index">01 / Project</p>
-                            <h3>Personal Portfolio</h3>
+                        <div class="project-content">
+                            <div class="project-heading">
+                                <h3>Personal Portfolio</h3>
+                                <span>01</span>
+                            </div>
+                            <p>A personal website that introduces me, showcases my skills, and presents my work.</p>
+                            <div class="project-tags" aria-label="Project technology">
+                                <span>HTML</span><span>CSS</span>
+                            </div>
                         </div>
-                        <p class="project-category">HTML and CSS</p>
-                    </div>
-                    <p class="project-description">
-                        A personal website that introduces me, showcases my skills,
-                        and presents my work.
-                    </p>
-                </article>
+                    </article>
 
-                <article class="project-card">
-                    <div class="project-visual visual-school" aria-hidden="true">
-                        <div class="document-mark">
-                            <span>ACTIVITY</span>
-                            <strong>01</strong>
+                    <article class="project-card">
+                        <div class="project-preview school-preview" aria-hidden="true">
+                            <div class="preview-toolbar">
+                                <span></span><span></span><span></span>
+                                <p>school-project.exe</p>
+                            </div>
+                            <div class="school-interface">
+                                <div class="school-code">
+                                    <p>01 <span>LEARN</span></p>
+                                    <p>02 <span>CREATE</span></p>
+                                    <p>03 <span>GROW</span></p>
+                                </div>
+                                <div class="school-badge">A+</div>
+                            </div>
                         </div>
-                    </div>
-                    <div class="project-meta">
-                        <div>
-                            <p class="project-index">02 / Project</p>
-                            <h3>School Project</h3>
+                        <div class="project-content">
+                            <div class="project-heading">
+                                <h3>School Project</h3>
+                                <span>02</span>
+                            </div>
+                            <p>A school project that demonstrates my creativity, knowledge, and learning.</p>
+                            <div class="project-tags" aria-label="Project category">
+                                <span>Academic Activity</span>
+                            </div>
                         </div>
-                        <p class="project-category">Academic Activity</p>
-                    </div>
-                    <p class="project-description">
-                        A school project that demonstrates my creativity, knowledge,
-                        and learning.
-                    </p>
-                </article>
+                    </article>
 
-                <article class="project-card">
-                    <div class="project-visual visual-creative" aria-hidden="true">
-                        <div class="creative-mark">
-                            <span></span>
-                            <span></span>
-                            <strong>A</strong>
+                    <article class="project-card">
+                        <div class="project-preview creative-preview" aria-hidden="true">
+                            <div class="preview-toolbar">
+                                <span></span><span></span><span></span>
+                                <p>creative.design</p>
+                            </div>
+                            <div class="creative-interface">
+                                <div class="shape shape-one"></div>
+                                <div class="shape shape-two"></div>
+                                <div class="shape shape-three"></div>
+                                <strong>A</strong>
+                            </div>
                         </div>
-                    </div>
-                    <div class="project-meta">
-                        <div>
-                            <p class="project-index">03 / Project</p>
-                            <h3>Creative Design</h3>
+                        <div class="project-content">
+                            <div class="project-heading">
+                                <h3>Creative Design</h3>
+                                <span>03</span>
+                            </div>
+                            <p>A creative activity where I used my imagination to develop new ideas.</p>
+                            <div class="project-tags" aria-label="Project category">
+                                <span>Design</span><span>Creativity</span>
+                            </div>
                         </div>
-                        <p class="project-category">Design and Creativity</p>
-                    </div>
-                    <p class="project-description">
-                        A creative activity where I used my imagination to develop
-                        new ideas.
-                    </p>
-                </article>
+                    </article>
+                </div>
             </div>
         </section>
 
         <section class="contact section" id="contact" aria-labelledby="contact-title">
-            <div class="contact-inner">
-                <p class="contact-kicker">04 / Contact</p>
-                <h2 id="contact-title">Have something<br>in <em>mind?</em></h2>
-                <p>
-                    Thank you for visiting my personal portfolio! If you want to
-                    connect with me, feel free to send me an email.
-                </p>
-                <a class="email-link" href="mailto:aaronlastimoso28@gmail.com">
-                    aaronlastimoso28@gmail.com
-                    <span aria-hidden="true">↗</span>
-                </a>
+            <div class="section-shell">
+                <header class="section-heading">
+                    <p><span>04</span> / Contact</p>
+                    <span class="section-rule"></span>
+                </header>
+                <div class="contact-grid">
+                    <div>
+                        <p class="code-comment">// new_connection</p>
+                        <h2 id="contact-title">Let's Build<br><span>Something Together.</span></h2>
+                    </div>
+                    <div class="contact-action">
+                        <p>
+                            Thank you for visiting my personal portfolio! If you want to
+                            connect with me, feel free to send me an email.
+                        </p>
+                        <a class="email-button" href="mailto:aaronlastimoso28@gmail.com">
+                            <span>aaronlastimoso28@gmail.com</span>
+                            <b aria-hidden="true">↗</b>
+                        </a>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
-        <div class="footer-inner">
+        <div class="footer-shell">
             <p>&copy; 2026 Aaron F. Lastimoso. All Rights Reserved.</p>
-            <p>Made with HTML and CSS.</p>
+            <p>Made with <span>HTML</span> &amp; <span>CSS</span></p>
         </div>
     </footer>
 </body>
